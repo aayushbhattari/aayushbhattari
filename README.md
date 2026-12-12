@@ -62,6 +62,7 @@ src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&
 
 - 🌐 **Portfolio Website** — My personal developer portfolio
 - 🎬 **Netflix Clone** — A frontend project built to strengthen my HTML and CSS skills
+- 🏋️ **FitZone** — A modern, responsive gym website built using HTML and CSS.
 
 > More projects coming soon 🚀
 
